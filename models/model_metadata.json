@@ -1,0 +1,35 @@
+{
+  "scope_label": "Company total",
+  "trained_through": "2011-12-09",
+  "history_days": 374,
+  "metrics": {
+    "model_mae": 7012.869,
+    "model_rmse": 10721.382,
+    "baseline_mae": 7223.058,
+    "baseline_rmse": 11790.453,
+    "test_start": "2011-10-02",
+    "test_end": "2011-12-09",
+    "test_days": 69,
+    "train_days": 277,
+    "selected_method": "Gradient-boosted model",
+    "improvement_pct": 9.07
+  },
+  "residual_std": 10749.6198,
+  "seed": 42,
+  "features": [
+    "lag_1",
+    "lag_7",
+    "lag_14",
+    "lag_28",
+    "rolling_7_mean",
+    "rolling_14_mean",
+    "rolling_28_mean",
+    "rolling_7_std",
+    "day_of_week",
+    "day_of_month",
+    "month",
+    "is_weekend"
+  ],
+  "algorithm": "HistGradientBoostingRegressor",
+  "validation": "chronological holdout, one-step-ahead rolling evaluation"
+}

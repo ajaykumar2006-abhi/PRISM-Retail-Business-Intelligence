@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+.streamlit/secrets.toml
+data/prism.db
+data/prism.stamp
+*.log
+.DS_Store
+.env
